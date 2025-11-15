@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import Navigation from "@/components/Navigation";
-import travelCollage from "@/assets/travel-collage.png";
+import travelCollage from "@/assets/travel-collage-new.png";
 
 const Index = () => {
   return (
