@@ -81,6 +81,68 @@ const Seoul = () => {
           </div>
         </div>
       </div>
+
+      {/* Recommendations Section */}
+      <div className="bg-background py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-foreground mb-8 glow-text">Must-Visit Places</h2>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Gyeongbokgung Palace</h3>
+              <p className="text-muted-foreground">Majestic royal palace with traditional changing of the guard ceremony and museums.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Bukchon Hanok Village</h3>
+              <p className="text-muted-foreground">Historic neighborhood with traditional Korean houses and cultural experiences.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Myeongdong Shopping</h3>
+              <p className="text-muted-foreground">Bustling district with K-beauty shops, street food, and trendy fashion boutiques.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">N Seoul Tower</h3>
+              <p className="text-muted-foreground">Iconic landmark offering 360° city views and romantic love lock terraces.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Gangnam District</h3>
+              <p className="text-muted-foreground">Ultra-modern area with high-end shopping, K-pop entertainment, and nightlife.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Dongdaemun Design Plaza</h3>
+              <p className="text-muted-foreground">Futuristic architecture hosting exhibitions, fashion shows, and night markets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Itinerary Section */}
+      <div className="bg-card py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-foreground mb-8 glow-text">Suggested 5-Day Itinerary</h2>
+          <div className="space-y-6 max-w-4xl">
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 1: Palace & Traditional Culture</h3>
+              <p className="text-foreground/90">Gyeongbokgung Palace tour, National Folk Museum, Bukchon Hanok Village, traditional tea ceremony.</p>
+            </div>
+            <div className="border-l-4 border-secondary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-secondary mb-2">Day 2: Modern Seoul</h3>
+              <p className="text-foreground/90">Gangnam district, COEX Mall, K-Star Road, Korean BBQ dinner, Gangnam nightlife experience.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 3: Shopping & Street Food</h3>
+              <p className="text-foreground/90">Myeongdong shopping spree, street food tasting, Namdaemun Market, N Seoul Tower sunset.</p>
+            </div>
+            <div className="border-l-4 border-secondary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-secondary mb-2">Day 4: DMZ Tour & River Cruise</h3>
+              <p className="text-foreground/90">DMZ guided tour to border, Third Infiltration Tunnel, Dora Observatory, evening Han River cruise.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 5: Art & Entertainment</h3>
+              <p className="text-foreground/90">Insadong art district, Korean calligraphy, Dongdaemun Design Plaza, K-pop concert or musical show.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 };

@@ -19,7 +19,7 @@ interface FormErrors {
   pin?: string;
 }
 
-const Home = () => {
+const Register = () => {
   const navigate = useNavigate();
   const [showModal, setShowModal] = useState(false);
   const [formData, setFormData] = useState<FormData>({
@@ -188,4 +188,4 @@ const Home = () => {
   );
 };
 
-export default Home;
+export default Register;
