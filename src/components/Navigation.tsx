@@ -1,4 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
+import { Button } from "@/components/ui/button";
 
 const Navigation = () => {
   const location = useLocation();
@@ -19,7 +20,7 @@ const Navigation = () => {
           <Link to="/" className="text-3xl font-bold glow-text">
             Voyage Flow
           </Link>
-          <div className="flex gap-6 overflow-x-auto">
+          <div className="flex items-center gap-6 overflow-x-auto">
             {destinations.map((dest) => (
               <Link
                 key={dest.path}
@@ -33,6 +34,11 @@ const Navigation = () => {
                 {dest.name}
               </Link>
             ))}
+            <Link to="/register">
+              <Button className="gradient-cyber text-background font-semibold shadow-glow">
+                Register
+              </Button>
+            </Link>
           </div>
         </div>
       </div>

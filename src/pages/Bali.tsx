@@ -81,6 +81,72 @@ const Bali = () => {
           </div>
         </div>
       </div>
+
+      {/* Recommendations Section */}
+      <div className="bg-background py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-foreground mb-8 glow-text">Must-Visit Places</h2>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Ubud Rice Terraces</h3>
+              <p className="text-muted-foreground">Iconic cascading rice paddies offering breathtaking views and photo opportunities.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Tanah Lot Temple</h3>
+              <p className="text-muted-foreground">Ancient Hindu shrine perched on a rock formation surrounded by crashing waves.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Sacred Monkey Forest</h3>
+              <p className="text-muted-foreground">Lush sanctuary home to hundreds of playful long-tailed macaques and ancient temples.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Mount Batur</h3>
+              <p className="text-muted-foreground">Active volcano offering sunrise trekking with spectacular panoramic views.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Seminyak Beach</h3>
+              <p className="text-muted-foreground">Trendy beach area with world-class surfing, beach clubs, and stunning sunsets.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Tirta Empul Temple</h3>
+              <p className="text-muted-foreground">Holy water temple where visitors can participate in traditional purification rituals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Itinerary Section */}
+      <div className="bg-card py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-foreground mb-8 glow-text">Suggested 6-Day Itinerary</h2>
+          <div className="space-y-6 max-w-4xl">
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 1: Arrival & Seminyak Sunset</h3>
+              <p className="text-foreground/90">Arrive in Bali, check into hotel, relax at Seminyak Beach, enjoy dinner at a beachfront restaurant.</p>
+            </div>
+            <div className="border-l-4 border-secondary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-secondary mb-2">Day 2: Ubud Cultural Experience</h3>
+              <p className="text-foreground/90">Visit Tegalalang Rice Terraces, explore Sacred Monkey Forest, traditional Balinese dance performance.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 3: Temples & Waterfalls</h3>
+              <p className="text-foreground/90">Morning at Tirta Empul Temple, visit Tegenungan Waterfall, afternoon at Ubud Art Market.</p>
+            </div>
+            <div className="border-l-4 border-secondary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-secondary mb-2">Day 4: Mount Batur Sunrise Trek</h3>
+              <p className="text-foreground/90">Pre-dawn hike to Mount Batur summit, breakfast with volcano views, hot springs relaxation.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 5: Beach Hopping & Water Sports</h3>
+              <p className="text-foreground/90">Surfing lessons, visit Tanah Lot Temple at sunset, explore Canggu's hip cafes and bars.</p>
+            </div>
+            <div className="border-l-4 border-secondary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-secondary mb-2">Day 6: Spa Day & Departure</h3>
+              <p className="text-foreground/90">Traditional Balinese spa treatment, last-minute shopping at Ubud market, transfer to airport.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 };

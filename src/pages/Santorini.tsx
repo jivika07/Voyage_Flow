@@ -81,6 +81,64 @@ const Santorini = () => {
           </div>
         </div>
       </div>
+
+      {/* Recommendations Section */}
+      <div className="bg-background py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-foreground mb-8 glow-text">Must-Visit Places</h2>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Oia Village</h3>
+              <p className="text-muted-foreground">Famous for world's best sunsets, white-washed houses, and blue-domed churches.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Red Beach</h3>
+              <p className="text-muted-foreground">Unique volcanic beach with striking red cliffs and crystal-clear waters.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Akrotiri Ruins</h3>
+              <p className="text-muted-foreground">Ancient Minoan city preserved by volcanic ash, Greece's Pompeii.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Fira Town</h3>
+              <p className="text-muted-foreground">Vibrant capital with cliff-side cafes, museums, and cable car rides.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Santo Winery</h3>
+              <p className="text-muted-foreground">Terraced vineyard offering wine tasting with panoramic caldera views.</p>
+            </div>
+            <div className="bg-card rounded-xl p-6 border border-border shadow-glow">
+              <h3 className="text-xl font-bold text-primary mb-3">Amoudi Bay</h3>
+              <p className="text-muted-foreground">Picturesque fishing village with seaside tavernas and cliff diving spots.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Itinerary Section */}
+      <div className="bg-card py-16">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-foreground mb-8 glow-text">Suggested 4-Day Itinerary</h2>
+          <div className="space-y-6 max-w-4xl">
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 1: Arrival & Fira Exploration</h3>
+              <p className="text-foreground/90">Arrive in Santorini, check into hotel, explore Fira town, cable car ride, caldera sunset views.</p>
+            </div>
+            <div className="border-l-4 border-secondary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-secondary mb-2">Day 2: Oia & Northern Coast</h3>
+              <p className="text-foreground/90">Morning in Oia village, visit Maritime Museum, sunset at famous castle ruins, dinner at cliffside taverna.</p>
+            </div>
+            <div className="border-l-4 border-primary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-primary mb-2">Day 3: Beaches & Ancient Sites</h3>
+              <p className="text-foreground/90">Red Beach morning, lunch in Akrotiri, archaeological site tour, black sand beach at Perissa.</p>
+            </div>
+            <div className="border-l-4 border-secondary pl-6 py-4">
+              <h3 className="text-2xl font-bold text-secondary mb-2">Day 4: Wine Tour & Sailing</h3>
+              <p className="text-foreground/90">Volcano boat tour, hot springs swim, wine tasting at Santo Winery, farewell dinner with caldera views.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 };
