@@ -3,8 +3,13 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+<<<<<<< HEAD
 import Index from "./pages/Index";
 import Register from "./pages/Register";
+import VoyageFlow from "./pages/VoyageFlow";
+=======
+import VoyageFlow from "./pages/VoyageFlow";
+>>>>>>> c06f952 (feat: update app styles and add VoyageFlow page)
 import Maldives from "./pages/Maldives";
 import Bali from "./pages/Bali";
 import NewYork from "./pages/NewYork";
@@ -20,9 +25,9 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Index />} />
-        <Route path="/register" element={<Register />} />
+        <Routes>
+          <Route path="/" element={<VoyageFlow />} />
+          <Route path="/register" element={<Register />} />
           <Route path="/maldives" element={<Maldives />} />
           <Route path="/bali" element={<Bali />} />
           <Route path="/newyork" element={<NewYork />} />
